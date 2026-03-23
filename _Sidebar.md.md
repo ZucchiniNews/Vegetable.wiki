@@ -5,5 +5,5 @@
 
 **Plugin Configuration**
 - [[MVC-Overview]]
-  - [[MVC-Subscription-Entity]]
+  - [[Subscription-Entity]]
   - [[Repositories]]
