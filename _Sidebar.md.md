@@ -5,5 +5,5 @@
 
 **Plugin Configuration**
 - [[Controllers]]
-  - [[HomeController]]
+  - [[MVC-Subscription-Entity]]
   - [[MovieController]]
