@@ -7,4 +7,5 @@
 - [[MVC-Overview]]
   - [[Subscription-Entity]]
   - [[Repositories]]
-   - [[BlobStorage]]
+    - [[BlobStorage]]
+    - [[Subscription]]
