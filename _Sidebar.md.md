@@ -1,9 +1,9 @@
 **Project Documentation**
 - [[CMS Overview]]
-- [[MVC Overview]]
+- [[MVC-Overview]]
 - [[Repositories]]
 
 **Plugin Configuration**
-- [[Controllers]]
+- [[MVC-Overview]]
   - [[MVC-Subscription-Entity]]
   - [[MovieController]]
