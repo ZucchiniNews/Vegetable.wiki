@@ -31,9 +31,8 @@ Indicates whether the payment was successfully completed
 Summary
 
 Each field ensures that the system can:
-
-Track who owns a subscription
-Identify the correct subscription plan
-Handle pricing changes over time
-Control access to premium content
-Support automation (emails, expiry handling, analytics)
+* Track who owns a subscription
+* Identify the correct subscription plan
+* Handle pricing changes over time
+* Control access to premium content
+* Support automation (emails, expiry handling, analytics)
