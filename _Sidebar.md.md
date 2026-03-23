@@ -1,7 +1,6 @@
 **Project Documentation**
 - [[CMS Overview]]
 - [[MVC-Overview]]
-- [[Repositories]]
 
 **Plugin Configuration**
 - [[MVC-Overview]]
