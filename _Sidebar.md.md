@@ -1,11 +1,13 @@
+## Table of Content
+
 **Project Documentation**
-- [[CMS Overview]]
+- [CMS Overview](cms-overview)
 - [[MVC-Overview]]
 - [[Figma]]
 
 **Plugin Configuration**
-- [[MVC-Overview]]
-  - [[Subscription-Entity]]
+- MVC
+  - [Subscription-Entity](Subscription-Entity)
   - [[Repositories]]
     - [[BlobStorage]]
     - [[Subscription]]
