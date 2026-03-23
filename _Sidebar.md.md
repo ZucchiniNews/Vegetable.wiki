@@ -6,4 +6,4 @@
 **Plugin Configuration**
 - [[MVC-Overview]]
   - [[MVC-Subscription-Entity]]
-  - [[MVC-Repositories]]
+  - [[Repositories]]
