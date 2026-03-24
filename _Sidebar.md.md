@@ -10,4 +10,5 @@
   - [[Subscription Entity|Subscription-Entity]]
   - [[Repositories]]
     - [[BlobStorage]]
+    - [[History]]
     - [[Subscription]]
