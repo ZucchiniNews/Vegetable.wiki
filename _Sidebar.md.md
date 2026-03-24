@@ -12,3 +12,5 @@
     - [[BlobStorage]]
     - [[History]]
     - [[Subscription]]
+  - [API]
+    - [[Weather API]]
