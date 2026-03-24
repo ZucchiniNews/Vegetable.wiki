@@ -3,6 +3,6 @@
 - documentation
 
 - resources used
-### Azure blob provider for Strapi: this will integrate the Strapi CMS to upload images to the Azure blob. 
+### Azure blob provider for Strapi: this will integrate the Strapi CMS to upload images to Azure blob. 
 documentation url:https://market.strapi.io/providers/strapi-provider-upload-azure-sa
 - our own interpretations.
