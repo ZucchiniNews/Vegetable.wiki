@@ -2,7 +2,7 @@
 
 
 ### How does it connect to Azure?
-**_containerClient** is our object holding information for the function, we're creating it with IConfiguration to pass into it our keypair containing our azure storage secret key + container("AzureblobStorage"),"zucchiniimages"
+**_containerClient** is our object holding information for the function, we're creating it with IConfiguration to pass into it our keypair containing our azure storage secret key + container("AzureStorage"),"zucchiniimages"
 
 
 _The secret key is held inside a connection string in **Azure portal > App environment > connection string**_\
