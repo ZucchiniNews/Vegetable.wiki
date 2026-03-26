@@ -12,12 +12,14 @@ Category tag
 Title
 Summary
 Date + reading time
+
 2. Weather Section
 Displays weather using Weather API
 Shows:
 Temperature
 Condition
 City
+
 3. Latest News Section
 ------------------------------------------------------
 Grid layout displaying multiple news cards:
