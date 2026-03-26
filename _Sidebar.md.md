@@ -16,3 +16,5 @@
     - [[Subscription|Service-Subscription]] 
   - API
     - [[Weather API]]
+- Azure Functions
+  - [[Timer Trigger]]
