@@ -14,6 +14,8 @@
     - [[Subscription]]
   - Services
     - [[Subscription|Service-Subscription]] 
+    - [[User|Service-User]]
+    - [[Email|Service-Email]]
   - API
     - [[Weather API]]
 - Azure Functions
