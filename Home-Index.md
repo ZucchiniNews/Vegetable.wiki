@@ -7,7 +7,7 @@ Featured News Section
 
 # Displays:
 
-Large image
+1. Large image
 Category tag
 Title
 Summary
