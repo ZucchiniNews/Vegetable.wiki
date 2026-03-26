@@ -22,6 +22,10 @@
     - [[Article|Controller-Account]]
   - Views
     - [[Index|Home-Index]]
+    - [[Local|Home-Local]]
+    - [[Sweden|Home-Sweden]]
+    - [[World|Home-World]]
+    - [[Sport|Home-Sport]]
   - API
     - [[Weather API]]
 - Azure Functions
