@@ -30,5 +30,4 @@
     - [[Weather API]]
 - Azure Functions
   - BackgroundJob
-    - [[Timer Trigger - Weather]]
     - BlobTrigger - Image resize
