@@ -15,3 +15,7 @@
 **Step 2 : Creating API Client**
 
 Creating an API Client to encapsulates all communication logic with the external API. This is important, why ? because  if the external API changes its endpoints, response format, or authentication method, you only need to update the API client, not every place in your application that uses currency data.
+
+
+
+
