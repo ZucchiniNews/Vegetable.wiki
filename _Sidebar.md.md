@@ -28,6 +28,7 @@
     - [[Sport|Home-Sport]]
   - API
     - [[Weather API]]
+    - [[Currency API]]
 - Azure Functions
   - BackgroundJob
     - [[Timer Trigger ‐ Weather]]
